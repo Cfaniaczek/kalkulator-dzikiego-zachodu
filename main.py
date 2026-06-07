@@ -26,6 +26,9 @@ class WildGunsCalc:
         # GŁÓWNY KONTENER
         main_frame = tk.Frame(root, bg="#fdfaf4", padx=15, pady=15)
         main_frame.pack(fill=tk.BOTH, expand=True)
+        
+        # Aś TODO: Ja bym rozwazyla zrobienie osobnych klas dla sekcji a juz na pewno 
+        # dla przycisków chociaz to bardziej w formie co mozna dodac dla przejrzystosci
 
         # --- SEKCJA 1: KALKULATOR MARSZU ---
         title1 = tk.Label(main_frame, text="🤠 KALKULATOR DZIKIEGO ZACHODU", bg="#fdfaf4", fg="#8b4513", font=('Arial', 11, 'bold'))
